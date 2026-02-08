@@ -24,8 +24,10 @@ with open(outputFilePath, mode="w") as output_file:
                     _pattern = "".join(list(item)[2:])
                     if len(re.findall(f"{_pattern}", str(line))) != 0:
                         output_file.write(line)
+                        print(line)
                         break
                 else:
                     if item in line:
                         output_file.write(line)
+                        print(line)
                         break
